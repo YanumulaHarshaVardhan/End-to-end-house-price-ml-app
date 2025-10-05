@@ -1,0 +1,16 @@
+{
+  "numeric_features": [
+    "total_sqft",
+    "price_per_sqft",
+    "sqft_per_bed",
+    "floors",
+    "bedroom",
+    "bathrooms",
+    "balconies",
+    "garden_flag"
+  ],
+  "categorical_features": [
+    "location_grouped"
+  ],
+  "location_categories": []
+}
